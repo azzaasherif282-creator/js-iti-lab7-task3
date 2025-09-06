@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Project 3</title>
+</head>
+<body>
+  <img id="myImage" src="https://via.placeholder.com/150/0000FF" width="150">
+  <br><br>
+  <button onclick="toggleImage()">Toggle Image</button>
+
+  <script>
+    const images = [
+      "b57dd07f4992b52741099d3fb34f05f4.jpg", 
+      "f6595d0bade18a4d2a773ba6f3afb155.jpg",
+      "Totoro's Rainbow Sunset.jfif"
+    ];
+    let currentIndex = 0;
+
+    function toggleImage() {
+      currentIndex = (currentIndex + 1) % images.length;
+      document.getElementById("myImage").src = images[currentIndex];
+    }
+  </script>
+</body>
+</html>
